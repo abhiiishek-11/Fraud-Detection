@@ -1,0 +1,12 @@
+.env
+src/.env
+
+data/
+models/
+
+*.csv
+*.joblib
+
+__pycache__/
+*.pyc
+.vscode/
